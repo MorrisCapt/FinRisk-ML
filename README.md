@@ -214,9 +214,6 @@ Full business-oriented slide decks (no code) are available in the `reports/` fol
 
 ---
 
-##  License
-
-This project is submitted as an academic assignment for the Great Learning Data Science programme. The datasets and business context are provided by Great Learning. All analysis, code, and documentation in this repository are original work.
 
 ---
 
